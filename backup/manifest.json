@@ -3,15 +3,15 @@
   "format": "sqlite-gzip-split",
   "parts": [
     {
-      "name": "prices.4aba6788db8c4c149b1b47d710e14ab480b170ab8a44041b7c3aaed426395503.part0000",
-      "sha256": "4aba6788db8c4c149b1b47d710e14ab480b170ab8a44041b7c3aaed426395503",
+      "name": "prices.372d76a5d69f25434d778d6dc55105fbccc3b8bc04ccaf5f299ae2455320eb6c.part0000",
+      "sha256": "372d76a5d69f25434d778d6dc55105fbccc3b8bc04ccaf5f299ae2455320eb6c",
       "bytes": 41943040
     },
     {
-      "name": "prices.5e779c9f6c418126d60a9698b9cb9655ad807829df4ffee511fb5a7860d3dd5b.part0001",
-      "sha256": "5e779c9f6c418126d60a9698b9cb9655ad807829df4ffee511fb5a7860d3dd5b",
-      "bytes": 3484857
+      "name": "prices.a384990606a658196595cc347166ab8b32ce04dee08f9af3d9eee5bffa8fc49c.part0001",
+      "sha256": "a384990606a658196595cc347166ab8b32ce04dee08f9af3d9eee5bffa8fc49c",
+      "bytes": 3570176
     }
   ],
-  "sqlite_sha256": "d27d42d47f05ba2b293d9898823f3de737b4789b249f3fcfb04b858b1f3fb26d"
+  "sqlite_sha256": "e271dca605b6806f9eea7a45534322ee994ccc8fccbf0ba050420cb3c360d5fe"
 }
