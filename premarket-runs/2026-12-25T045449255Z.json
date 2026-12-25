@@ -1,0 +1,1226 @@
+{
+  "schema_version": 1,
+  "mode": "latest",
+  "status": "partial",
+  "generated_at": "2026-12-25T04:54:49.249Z",
+  "briefing_date": "2026-12-25",
+  "cutoff_at": "2026-12-25T04:54:49.249Z",
+  "news_window_hours": 48,
+  "markets": [
+    {
+      "symbol": "^GSPC",
+      "name": "標普500",
+      "group": "美股",
+      "status": "ok",
+      "close": 7430.93,
+      "previous_close": 7378.43994140625,
+      "change": 52.49005859375029,
+      "change_pct": 0.7113977888359102,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T18:41:06.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=10d",
+      "payload_sha256": "13d7bd5caaa7f423f52a31608b9c0f3ade5b069d2c2933644597b19300e548d4"
+    },
+    {
+      "symbol": "^DJI",
+      "name": "道瓊工業",
+      "group": "美股",
+      "status": "ok",
+      "close": 50539.1,
+      "previous_close": 50106.4609375,
+      "change": 432.63906249999854,
+      "change_pct": 0.8634396730586191,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T21:00:00.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=10d",
+      "payload_sha256": "d9e306bf6f3078820a5d6d198a6f045e7a36fededc3864a8696ff93aca4780e2"
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "那斯達克",
+      "group": "美股",
+      "status": "ok",
+      "close": 25187.15,
+      "previous_close": 25028.9609375,
+      "change": 158.18906250000146,
+      "change_pct": 0.6320240895937079,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T19:15:59.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=10d",
+      "payload_sha256": "284c6572bda51501d7c642572e9fa68c8c558415dcb305e1594c4d93c85478f1"
+    },
+    {
+      "symbol": "^SOX",
+      "name": "費城半導體",
+      "group": "美股",
+      "status": "ok",
+      "close": 9743.253,
+      "previous_close": 9831.26953125,
+      "change": -88.01653124999939,
+      "change_pct": -0.8952712665462714,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T19:15:59.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5ESOX/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=10d",
+      "payload_sha256": "c98169f200b02e0009a8064863fab025a7cab396c68d5644bdbb2fc24e9bcb82"
+    },
+    {
+      "symbol": "^VIX",
+      "name": "VIX 波動率",
+      "group": "風險指標",
+      "status": "ok",
+      "close": 14.82,
+      "previous_close": 15.680000305175781,
+      "change": -0.860000305175781,
+      "change_pct": -5.484695717077925,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T18:15:00.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=10d",
+      "payload_sha256": "71ccd99f9bf5b809989d27905f53520d4c1386a68192ab7bd10fd7cbedf32e04"
+    },
+    {
+      "symbol": "^STOXX50E",
+      "name": "歐洲50",
+      "group": "歐股",
+      "status": "ok",
+      "close": 6257.19,
+      "previous_close": 6241.5,
+      "change": 15.6899999999996,
+      "change_pct": 0.2513818793559164,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T17:00:00.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "Europe/Paris",
+      "currency": "EUR",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?interval=1d&range=10d",
+      "payload_sha256": "3db13d2acea8e9f4b4456b9840680ae75636b386e0f6655bf56a222865ea1b17"
+    },
+    {
+      "symbol": "^N225",
+      "name": "日經225",
+      "group": "亞股前次收盤",
+      "status": "ok",
+      "close": 60268.24,
+      "previous_close": 60615.390625,
+      "change": -347.15062500000204,
+      "change_pct": -0.5727103651738674,
+      "session_date": "2026-12-25",
+      "previous_session_date": "2026-12-24",
+      "quoted_at": "2026-12-25T04:39:45.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "Asia/Tokyo",
+      "currency": "JPY",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EN225/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=1d&range=10d",
+      "payload_sha256": "602cec899987a8d87c7cd725cdc37299d77e7b7dbe8328d747c80e10c2d0b125"
+    },
+    {
+      "symbol": "^HSI",
+      "name": "香港恆生",
+      "group": "亞股前次收盤",
+      "status": "ok",
+      "close": 22697.41,
+      "previous_close": 22593.490234375,
+      "change": 103.91976562499985,
+      "change_pct": 0.4599544583284043,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T04:09:14.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "Asia/Hong_Kong",
+      "currency": "HKD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=1d&range=10d",
+      "payload_sha256": "3e1d49308e964d7f5f1adbb1443095f2ec09f26ef7c5b91fb3b078a484be93a0"
+    },
+    {
+      "symbol": "^TWII",
+      "name": "台灣加權",
+      "group": "台股前次收盤",
+      "status": "ok",
+      "close": 38040.02,
+      "previous_close": 37271.12890625,
+      "change": 768.8910937499968,
+      "change_pct": 2.0629670104278963,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T05:33:25.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "Asia/Taipei",
+      "currency": "TWD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5ETWII/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1d&range=10d",
+      "payload_sha256": "cdeb4ea9f5c0873a8350c123a021cb82ad5296893fb0858bb21b095af3fe058e"
+    },
+    {
+      "symbol": "TSM",
+      "name": "台積電 ADR",
+      "group": "權值股線索",
+      "status": "ok",
+      "close": 348.11,
+      "previous_close": 349.8500061035156,
+      "change": -1.7400061035156114,
+      "change_pct": -0.49735774565079494,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T18:00:02.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/TSM/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=10d",
+      "payload_sha256": "e4427fb7553c92320b20d5d7673aff71f94b43e1cde2fd7d018395c6e7258cac"
+    },
+    {
+      "symbol": "TWD=X",
+      "name": "美元／新台幣",
+      "group": "匯率",
+      "status": "ok",
+      "close": 32.981,
+      "previous_close": 33.0536994934082,
+      "change": -0.07269949340820148,
+      "change_pct": -0.21994359034667177,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-25T04:49:08.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "TWD",
+      "unit": "新台幣／美元",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/TWD%3DX/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?interval=1d&range=10d",
+      "payload_sha256": "6cc951c2e69ebe41291d4da1860b6961886587ad179d6ce19677162834faa6bc"
+    },
+    {
+      "symbol": "^TNX",
+      "name": "美國10年期殖利率指標",
+      "group": "利率",
+      "status": "ok",
+      "close": 5.028,
+      "previous_close": 5.0279998779296875,
+      "change": 1.2207031208077979e-7,
+      "change_pct": 0.0000024278105525965543,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T19:59:54.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "%（殖利率指標）",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=10d",
+      "payload_sha256": "7585b0cdd02fc970d1a79823c5dce680804bd535f2c70d4123cc71d2980b79e5"
+    },
+    {
+      "symbol": "CL=F",
+      "name": "WTI 原油近月",
+      "group": "能源／地緣風險",
+      "status": "ok",
+      "close": 80.93,
+      "previous_close": 81.29000091552734,
+      "change": -0.36000091552733693,
+      "change_pct": -0.44286002149444004,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T18:44:59.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/CL%3DF/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1d&range=10d",
+      "payload_sha256": "a8670c09aaf0535d96db6b5730c20a2431fe67adbf1c53d5ff931650a531a9a6"
+    },
+    {
+      "symbol": "GC=F",
+      "name": "黃金近月",
+      "group": "避險背景",
+      "status": "ok",
+      "close": 3646.7,
+      "previous_close": 3618.60009765625,
+      "change": 28.099902343749818,
+      "change_pct": 0.7765406948933018,
+      "session_date": "2026-12-24",
+      "previous_session_date": "2026-12-23",
+      "quoted_at": "2026-12-24T18:44:57.000Z",
+      "quote_type": "來源最新報價（可能延遲）",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "unit": "",
+      "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+      "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
+      "warning": null,
+      "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=10d",
+      "payload_sha256": "2153efaef569b19a50d3d4761e41ec93fe962d46ffcfb2cdb9df3c5df5129fa6"
+    }
+  ],
+  "futures": {
+    "status": "error",
+    "rows": [],
+    "error": "沒有可驗證的 TX 月合約資料，請查看官方行情",
+    "skip_reason": "unavailable",
+    "source_url": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut"
+  },
+  "calendar": {
+    "status": "partial",
+    "events": [],
+    "unparsed_events": 313,
+    "source_url": "https://www.bls.gov/schedule/news_release/bls.ics",
+    "window_hours": 48,
+    "note": "僅BLS未來48小時日程；不涵蓋FOMC、BEA的PCE／GDP或台灣事件，不能視為完整重大事件清單。",
+    "payload_sha256": "92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501"
+  },
+  "feeds": [
+    {
+      "source": "中央社財經",
+      "category": "台灣",
+      "url": "https://feeds.feedburner.com/rsscna/finance",
+      "status": "ok",
+      "payload_sha256": "7957d19f1b3090b970ad1761b485bd8443d809ebc060aa6b36b0a2c460119f8b"
+    },
+    {
+      "source": "Google 新聞・台灣財經彙整",
+      "category": "台灣",
+      "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=zh-TW&gl=TW&ceid=TW:zh-Hant",
+      "status": "ok",
+      "payload_sha256": "6517b017ed391968b6271978d1d4ffde5aae7d405ca7e2f9ad712d0083be89ed"
+    },
+    {
+      "source": "BBC World（英文）",
+      "category": "國際",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "status": "ok",
+      "payload_sha256": "a6eb6ecf2a5743301064f87d74c52aab4e31b32cea21e733ce800a6296460f8a"
+    },
+    {
+      "source": "BBC Business（英文）",
+      "category": "國際",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "status": "ok",
+      "payload_sha256": "840793672e225a8326f22172e49ebeb3723e6eaca24ddcccfc6b41b364fa0de0"
+    }
+  ],
+  "news": {
+    "台灣": [
+      {
+        "title": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低 - Yahoo股市",
+        "description": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低 &nbsp;&nbsp; Yahoo股市 川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：「V轉規律」已啟動- 證券 &nbsp;&nbsp; 工商時報 台股跌什麼？除了AI晶片禁令，更要當心AI加速迭代的風險 &nbsp;&nbsp; Yahoo股市 00981A、00403A慘遭雙殺！奇鋐、創意、欣興、健策…9大重疊持股曝光分析師示警- 基金 &nbsp;&nbsp; 旺得富理財網 美股騙線費半翻黑…",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQOFE1UWtUT0JyanJMaVBsaVJuTndiZmFBM3RUMlc2UVBPNHRmX29GX3NsVEgyeFBUWm9IQTNiUU80Um5iYlFhZGxJWm5MNEhFWUQya01tcXJpaUxKT2IxNGE5NXJ0bC1qWEl6ZFVjQVpkWXQwbzRpM09WODhTSEhsczNab21LTGowa1lfNi1RT3Z1MUlqRVBxR3V5Q1RqSXF0YVN0WDZ3QjNwYVRGMzEwV2JvZENKUUxEQWluZUtBVnhscm5kSEh4ajVjbWlfcDlQVUgxdmFMYlZSRHA1Mm1WQlFqUnFYOGd4SXhsMVJROGM3QURJZnJ5XzhFd08wV0FSR0ZySEhNcTVLUl9aVnV5ZGdpXzZTVE51OVdYbHZRb1FCcGluOGVmTFdjS0JhdnZldnpNRHB1ZVZuM0dJMXF3amlSY1hoQzBMRVN2YVJGM2MyUTBqNWx0a082NjRPZ0JwR2xCR1NUc2wyZ1NrcDN3dmQ0X213a0ROdHNGZ3NMbDdlNnNMdHlUMFAwQ0tqa2Y0bURwZVlHc21xdDg?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T02:31:40.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 - Yahoo股市",
+        "description": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 &nbsp;&nbsp; Yahoo股市 台股重回3萬8仍不樂觀？陳重銘點年底反彈關鍵 行情全靠它撐了 &nbsp;&nbsp; Yahoo股市 盤勢分析》下週看內資作帳 指數震盪 外資已低接 &nbsp;&nbsp; 自由財經 台股迎「5大利多、6大利空」試煉 明年Q1仍處餘震期 &nbsp;&nbsp; ETtoday財經雲 沒有永遠的敵人！外資5天狂掃878億變好朋友 專家點破台股沒W底關鍵 &nbsp;…",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNDNCaGM0R0dRZmhmTWVRNnBfVjdUSTdxdUgxSjM4cVJ6TTRGaDFwTk5pd01paWlKUXB2djBvODFneTl3eWc4NGpTSlEwRlc1S1lYRno5N3h5YWd6Ym5MRVNUbzB3a3c0cDNWQUFjd1gydUJyajhYSjNjWFBEUjlTUTJuTkgzRGF4c0J6UUNISUVfWU5EZml4bkZOQ284TktnSnVTWTFja09lTHVSVHRMNVl6VmlHMXdwQ3Z0akFpS0pNZFQyOFNnUElEUElKdG9KUUhCNGQ0ODR1ZEZ6aWU3bmhqTFVGeTd4OWlzOE10dTRFM2VNa2VQU3BiMmlNejFmSkU0aDk0U2drak42a2Z4eUlfenhGa282eDYwUGlCQkVNc2FaaGIzZzlZS0hraFZpRnN0bmJyWmtDOHItcVhVelBZUnpGX3RZTDh5UUZLSDZaZExDTkJQM0E1U2xCUFo1eGtBTi14dGNPOENyMVc0WkNsZHBMSzhMNTg4LWFzWUxnVENm?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T01:42:19.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 - Yahoo股市",
+        "description": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 &nbsp;&nbsp; Yahoo股市 台股下周慘了？川普簽發「晶片管制」聖誕禮包 內行看封關行情：供應鏈緊盯「這反應」 &nbsp;&nbsp; Yahoo新聞 川普允簽最嚴晶片管制法案轉折、後續發展一次看| 全球財經| 全球 &nbsp;&nbsp; UDN 怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制 &nbsp;&nbsp; TechNews 科技新報 川普表…",
+        "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQTno5X0tYSU9RNEpQa05HQ28wQzdBTXN3cVdqWVJRZUhXNU8zYktuZ2NFbEt3elhTUTFKeG4wMy00V21sYjN0NE1WVWxJSjJiTm9FR1BDY2pLUGJaVnlRQTlHZ0Z0VVFTMk4yUjF1V1BzanpYSEdhblZMNHZld2NuQWZYWVdZR05scnhOdXZoa2k1NklyTFhqZUh6MFZ2RTJRT2VyUFIzSzd2S2hvQkV0d25TZVZXREdVMndtSGNYWVRmdjFLdVUzX1JGanFUaV9hY0ZBU21zV2NaSVY2WjBJcFVOcm14M1hZTlZta0paTXF2aml2MUE2dkIyOE9GZ1h1N0dIUUlLWDV3dTdxVkRTZDZ1RU42YWlpTnRWbU9Jem5tRm5HSzJIenk4Y1FiN1RqQUJXNmhsZkViSjhaeWVaY2FRb1lUdzJsQmJiMW9Tck1MY2lyVGlJQ3U1dTFpbTFGc0ZTLTliaUlLTVRBS1BuX3JDZERmSjRwSl9OZDBOU1ZOb0NkMjJLWnZzTTk4Vk5RbnBocGVmRUZZQTVHMWRkVWg4empBTG9xRUYzdTk1UkNxbXpUNk01ajBDa1BnQUtISmtQSENyS3VVOFhfV0lhRDc3T3Z5SmJ1XzZsM0RiY2x1YUFMZDRldzVpd081dnZENk9sUTRyamEtQUdhcTM4TEZjTQ?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T01:12:27.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低 - 自由財經",
+        "description": "美股收盤》川普稱將簽晶片管制法案！費半轉跌 台積電ADR走低 &nbsp;&nbsp; 自由財經 耶誕行情有望！輝達反彈、美中貿易休戰延長 美股道瓊重返5萬點 | 國際要聞 | 全球 &nbsp;&nbsp; NOWnews今日新聞 道瓊耶誕夜上漲432.69點！美中延長貿易休兵提振市場，標普500回升至距離歷史高點5%以內 | 國際中心 | 財經 &nbsp;&nbsp; 風傳媒 美中延長貿易休兵提振市場 美股耶誕夜多收高 &nbsp;&nbsp; TVBS新聞 美股收盤／…",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMEdZbm1wR0pQWjVQSHp0Z1BOWS1zWHhVWnZ4SHU4Ui1oSTVLMHItUUpzSWlTZVdubGxmSE9oczFYMThhdzJHLWdXdHpIc3hLZl9CS0tOZmZPdkxnaC1Z0gFkQVVfeXFMTjhSM0lFOXFtOUg5OXM4NmJSaTVBd0t1cTNveHVyR2ZYZnFLdkd2RGROSFRWRmxsd3VGZlZrVy1hd2QxSy1tcDBxY1pBcGU3d0VYZHBfeHZGMHl6MUh2bFMwRy1uag?oc=5",
+        "publisher": "自由財經",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T22:01:26.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "〈美股早盤〉耶誕行情登場！美中貿易休戰激勵四大指數齊揚 道瓊漲逾200點、輝達勁揚 - 鉅亨網",
+        "description": "〈美股早盤〉耶誕行情登場！美中貿易休戰激勵四大指數齊揚 道瓊漲逾200點、輝達勁揚 &nbsp;&nbsp; 鉅亨網 美中貿易休兵差點談崩？港媒曝內幕：中方一要求讓美官員措手不及 &nbsp;&nbsp; UDN 港媒：中國沒興趣短期續約 美中談判險破局 &nbsp;&nbsp; Yahoo新聞 中美貿易休戰延長川普：將有正面加碼- 日報 &nbsp;&nbsp; 工商時報 美中貿易休戰延長半年 前白宮官員：維持戰略穩定 &nbsp;&nbsp; Rti 中央廣播電臺",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBdjNqS3UzUmwzZU11UVZ3WTNXRGhwdFB1eE5JTzdtVE1scERibWZvdV93alh1MFM0clpoMnJEU1diYzBCOTByRXNhc3BvZ2M?oc=5",
+        "publisher": "鉅亨網",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T14:55:07.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "快訊／美股開盤4大指數齊漲！道瓊上漲156點 台積電ADR漲0.15% - Yahoo新聞",
+        "description": "快訊／美股開盤4大指數齊漲！道瓊上漲156點 台積電ADR漲0.15% &nbsp;&nbsp; Yahoo新聞 美股早盤／美股今天提早3小時收盤！四大指數均震盪 晟碟漲逾3%、台指期夜盤上漲200點 &nbsp;&nbsp; Yahoo股市 投資人注意！美股平安夜提前收盤 耶誕節休市1天 &nbsp;&nbsp; 自由財經 美股平安夜提早收盤！耶誕行情連3年熄火 這7天能破魔咒？ &nbsp;&nbsp; 中時新聞網 美股聖誕連假來了！美股今晚僅交易3.5小時 下週一恢復交…",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZUJpWFg4aHg2cjFDMXVCTTBuSjluYjFmbWFGY3djVENhS21kSVhRNG9BZV9WQkJTUkIxaVBlN1V6eVpfNmdUYWhMek02N0YyTDNwR3FWbzB0Z2labFdfa3h2UVVnN0x6eHE5RDlfREtGMXVsQXJsT1pwNFgtbTZoaUtOQnZ0azhUOWtJT092UEtCV2dxcktSOElHQ2VuSlVMcHdwQVNHUTRqcTMzSlNPTk1uemIwTmx4ZGd6VTBSRjFabjhsZHBEa0RINzRPdFZTdEU2VW1jQlhSc3RNcC13ZjEwa3B6QjZReDQwZFM0d3JESkthaVV3cmtXbEVZQnhjaHdBLXZzd19JSkozTTdQTWhoTDBXTExHRFNZQkJhN08yMlh3R3EtdTZpUWhVbDZvUG5jNGlidmUxS3F6Q0cwc1ZKcjlrWkszcnlHa2JGYjNNbHlsX2c?oc=5",
+        "publisher": "Yahoo新聞",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T14:41:00.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "技嘉尾牙》捲輝達風波！葉培城霸氣喊「沒在怕、不碰灰色地帶」...明年不算東南亞業績仍高度成長 - Yahoo股市",
+        "description": "技嘉尾牙》捲輝達風波！葉培城霸氣喊「沒在怕、不碰灰色地帶」...明年不算東南亞業績仍高度成長 &nbsp;&nbsp; Yahoo股市 技嘉40周年尾牙送大禮！葉培城加碼每人3萬元大紅包 談公司未來霸氣喊：沒在怕的 &nbsp;&nbsp; Yahoo股市 技嘉尾牙為黃仁勳請到最愛女神開唱 董座葉培城奮鬥40年看庫存沒在怕！ &nbsp;&nbsp; ETtoday財經雲 技嘉旺年會葉培城：就算明年不計東南亞業績仍高度成長| 產經 &nbsp;&nbsp; 中央社 CNA 遭…",
+        "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxNQUhfNkYxTTdfOEo0eVA0ZEZFcEVlRGNCTTA4ZlZ5djRCNklKQmZxYVVxMmtkN01YM2hPb2t4WVg4bTZidXBNcm82VWxhaWdkd1J3ZGw5clRXMFpCLWFFUUZDSm5ya2RXbFZjak80bXgwZkJTekxlS1kwM1p3X3YtTTZjZTNCRkRPMFdrWXl6bDljdkhDUTlrbm9Xa1d5ZHZUdzZpMGxxZjZZVmxwX3ZxMkRPSHNGM1YyQURuNlg4dHFfTW1wVDJQUTdjM1lpekxpUThJWVNwMFF4djUyellXaEdmZmhwekZSb2xQZUJvQ25admM5QXZzVXZ5anBZUENhT2oxdmtzTjVWeTRNbWlhZm1scjdDTmVCc184cS14MGZGei1RN1d0SDNKczFkLWZTWjBKU3czTXY1UklyLWphU0FiamNUNm9QVWp3cVhtSEdBc2hOZjBSR3BjNmdPSkV0VGIyMnJFMXU1SkVpX3lsMmdJWl9TeERSVWdHcE43alRoUUJRNUVyZWZ1Qzc4RThDZjBUZUJsNVM2LV90QmdhSmt6LUZaSmxFcmlEd3NKTzBGUWJVR29PNVZ1REhXQXFkVEtBMW5EeVFWYlNVdWl5eGZyeVAwbmJZUzFOcUUyU2cxcEtpTTRveF83U2xuWjFad3RSVGJUOHdXdkdiaVhId1BFdlFRWDFCSE1kd2tPaTdFcmpMYmY4S1E0bXZmOXJHdEZCZEFQazAwNmljNTNKRDNsYWFHUXczUHJqRUFjLWFCWGRIN0NoelAyUE5yaEg1MzFuZ0J0WUp0c1VDWEYw?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T11:11:51.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉 - Yahoo股市",
+        "description": "央行鬆綁房市也沒用？台經院劉佩真：2027房價難V轉 &nbsp;&nbsp; Yahoo股市 限貸令鬆綁救房市？2026年交易量預測分析 &nbsp;&nbsp; 591新聞 第二戶成數鬆綁卻不給寬限期！換屋族雙房貸月付驟升 建商喊恢復寬限期 央行敢不敢接？ &nbsp;&nbsp; Yahoo股市 頂級客層不受政策牽動！百億級富豪聚落「國際台中會」啟動第二波銷售 &nbsp;&nbsp; UDN 股票跌20%，買房頭期款少80萬！六都交易量月減8.8% 房貸鬆綁救不了購買…",
+        "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTnVoZm1ySmc3SElHWXNnZWhCMmRPMkRVbzFRLTFIZzZtQWZEVzB2azE5ZDRwUU5YVHM1bXFiNk9YaEJZTWRjWHkxNDFTaXpjNE55aC00ZE9tMXdpUmMtVEdYMU5sVjdXSWtPaXdIYnF6NEVuYkJ2OGRHY3ZPT2ZVTnRMc21HSDc4c2VObkVGQk80b1ZmUFRfdG9GUWFrdXNEeXdwRFVwRDhXUVE5NDRmcHBSa2NpTHNjdjRmT2tYMU5HOE5jLUpMNW80YzZMNUNhczhuYW9ZdHA5YkU5a1RoVnJnQmY5UFR4MkpmSHNPcTQzaGpBN2ZTcFhzMGFPSW9KN0JIdGRYUU1LWWk1UDU1ZFlEUllEU2g5QmxUWkNGUDlFRXU0TGo1NTEyaUVVdktpQzdjMTlkZHVPY0thb2ZGdVJsWFNaYTJSRHZJY1dVY1dYUV9ReXctYjlWWkxtUQ?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T04:25:46.000Z",
+        "relevance_tags": [
+          "央行／重要經濟數據",
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "美國晶片出口管制趨嚴 台廠帳上庫存與資金壓力漸增",
+        "description": "（中央社記者吳家豪台北25日電）美國針對人工智慧（AI）晶片出口管制祭出新規，經濟部表態台灣廠商將配合法遵。台灣代工廠與品牌廠業者私下透露，新規在實務上主要針對多層轉手與流向不明的客戶，對主打大型雲端服務供應商（CSP）的業者影響並不大。",
+        "url": "https://www.cna.com.tw/news/afe/202612250074.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-25T04:14:12.000Z",
+        "relevance_tags": [
+          "半導體／權值股"
+        ]
+      },
+      {
+        "title": "分析：美晶片管制對台積電影響有限 留意台廠客戶結構",
+        "description": "（中央社記者吳家豪台北25日電）美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利率。",
+        "url": "https://www.cna.com.tw/news/afe/202612250032.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-25T02:33:43.000Z",
+        "relevance_tags": [
+          "半導體／權值股"
+        ]
+      },
+      {
+        "title": "30年盟友成隱患！紐時揭美超微涉晶片走私 輝達仍供貨 - UDN",
+        "description": "30年盟友成隱患！紐時揭美超微涉晶片走私 輝達仍供貨 &nbsp;&nbsp; UDN 黃仁勳心寒了？昔日戰友爆驚天內幕 美超微員工竟偷賣AI晶片給中國 &nbsp;&nbsp; Yahoo新聞 AI代理人發現阿里巴巴模型文件中，包含美國禁止出口至中國的Nvidia高階晶片 &nbsp;&nbsp; iThome 誰是輝達晶片走私後門？紐時揭美超微員工涉824億交易 董事會早獲警告 &nbsp;&nbsp; TVBS新聞 輝達管制晶片流陸Megaspeed挨告- 國際 &nb…",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DMENBLWU5ZkxXNXdFamNvREZnZ2tQSlRTUWlJNFlMbXRhOU9KczByTG15T2NHY1FVVzduRVptSnN4QWpQS3FlVERBQlNabGsy0gFWQVVfeXFMUFp0bGtCS01qZF9xZUhTbTFnemJpaFg2RFI1ei00UXFsT3hPYy1GN3VPTkI3UFpSMlRQaHR1alFFNXd2OXpySkE2ejljRzNoeXRIbXdxMFE?oc=5",
+        "publisher": "UDN",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T01:47:53.000Z",
+        "relevance_tags": [
+          "半導體／權值股"
+        ]
+      },
+      {
+        "title": "2027年美股還能漲？專家：別掉進「漲多就該跌」的賭徒謬誤 - 鉅亨網",
+        "description": "2027年美股還能漲？專家：別掉進「漲多就該跌」的賭徒謬誤 &nbsp;&nbsp; 鉅亨網 美股出現罕見「恐慌訊號」 歷史經驗預示2027年有機會大漲 &nbsp;&nbsp; Yahoo股市 Euronews 精選：號稱準確率超過84% 「1月晴雨表」精準預測2027年股市走勢？ &nbsp;&nbsp; 經濟日報 2027年股市展望，半導體股和AI股還能買嗎？ &nbsp;&nbsp; 天下雜誌 花旗喊標普500上看8300點 示警四成個股已跌入熊市 &nbsp;&nb…",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45dnZMaGJrblhXVjFucUFfN1RnWmY1RW9ELVNsa1VGU0J2M1B0eTF6RGtLS0FiVGxyVWpSQTh5RVRWVlZuenJ6ODdpUTdVV0k?oc=5",
+        "publisher": "鉅亨網",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T00:30:12.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "台股破底翻、AI多頭回來了？14檔甜甜價名單曝光 專家卻提醒明年恐再探「這價位」 - 工商時報",
+        "description": "台股破底翻、AI多頭回來了？14檔甜甜價名單曝光 專家卻提醒明年恐再探「這價位」 &nbsp;&nbsp; 工商時報 台股2026封關倒數！ 「多頭總司令」張錫：布局 1類型ETF &nbsp;&nbsp; ETtoday財經雲 台股2天狂跌2249點！邱沁宜傻眼喊「耶誕奇蹟」 揭AI竟自己生女兒 &nbsp;&nbsp; 自由娛樂 2027 AI 族群成長估33% 大都會投信：中小型股的配置回歸基本面 &nbsp;&nbsp; 經濟日報 台股2天暴跌2249點！ 多頭總司令…",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PanFtZnpXQTRCU0t1LXZuTlgwYmFnZnUwVHNCUVlzRGVJUlR5bGtLc3lJZzFucUlxZW03eXBJbUNHRTljY3ZxUTV2YkFHaDNlc3NjVTZkWlBldENwc2hz?oc=5",
+        "publisher": "工商時報",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T23:18:00.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "川普又替台積加碼 喊斥資4,500億美元在德州設廠 - Yahoo新聞",
+        "description": "川普又替台積加碼 喊斥資4,500億美元在德州設廠 &nbsp;&nbsp; Yahoo新聞 前往 Google 新聞瀏覽更多頭條新聞和觀點",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxObEx6cG9UbngyLV84UnFMVWx6RkVhYURUaFRkeGRtQzVIbmp1aUJwWUJzQXZ2enFKdko2eFptdDNtendONGl0YmJEVXJwNk02dktQeWFVZnAzVjAzaTFMNkFlZEVjcG5Vd0IwOW1uNnlNYlJpRnY5WWIxcTEyOFUwR0JfVEVrY3h0T3poenBockFNTlNfQnhzZklwZDlqZG5BbTEzYUVuVHVLQUdxZG9VSmhnQ2d4cXJpbHA5R28yQ1o0YzNOZ2F6d3dOZHJDUUtpQ19Ka2c3MWhmbEh2SThxQndzSjNhcWY4VDZfNFRpUjl4ajVHLWJjZE1Wa3dWc2t6RWk2R2pCanlpUWNmYWdTcDFfNFA0Y3J6ZGRiV1pkRWxtMjhNY1dEaDFkcVNya0FSc1o2c3hjZDBfcVdaSzdz?oc=5",
+        "publisher": "Yahoo新聞",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T22:51:09.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "國際油價持穩 全年漲幅估至少4成",
+        "description": "（中央社倫敦24日綜合外電報導）美國總統川普（Donald Trump）排除立即對伊朗採取軍事行動，緩解市場對中東原油供應進一步中斷的疑慮，國際油價今天終場大致持平，但全年漲幅仍可能達到至少40%。",
+        "url": "https://www.cna.com.tw/news/afe/202612250008.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-24T20:29:45.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "美中延長貿易休兵提振市場 美股耶誕夜多收高",
+        "description": "（中央社紐約24日綜合外電報導）全球股市今天在耶誕夜的清淡交易中走揚，華爾街股市因應假期而縮短交易時間，終場多半收高。儘管美國與中國在晶片出口問題的緊張情勢仍未緩解，雙方延長貿易休兵仍提振市場。",
+        "url": "https://www.cna.com.tw/news/afe/202612250006.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-24T19:08:39.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "外資單周狂買台股逾700億 15檔績優股名單曝光台光電、奇鋐入列- 日報 - 工商時報",
+        "description": "外資單周狂買台股逾700億 15檔績優股名單曝光台光電、奇鋐入列- 日報 &nbsp;&nbsp; 工商時報 【Follow法人】外資送聖誕禮物！狂掃華南金、中信金各逾12萬張 回補台積電近64億元 &nbsp;&nbsp; Yahoo股市 台股反彈外資買超252億元 加碼華南金12萬餘張居冠 &nbsp;&nbsp; 經濟日報 外資狠砍「這檔」2.4萬張 投信力挺反擊！9萬股東鬆口氣 &nbsp;&nbsp; 三立新聞 法人重押電子權值龍頭、大砍記憶體與金控！資金輪動加速，…",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xN2h1Snc5T1FTUlM5dFM5b1Y0bm5wSjktZEtKMkczd0ZwVUtqT1dhdGg3Q1pRX0UyRHpobWNuX3F2NW9oRmdDWnA1VlljOUNPNHpKMEJtY3lCTkx5bVhV?oc=5",
+        "publisher": "工商時報",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T19:00:00.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "美中延長貿易休兵 倫敦、巴黎股市收高",
+        "description": "（中央社倫敦24日綜合外電報導）今天是耶誕夜，市場交投清淡，倫敦與巴黎股市僅交易半天，雙雙收高。儘管美國與中國在晶片出口問題上關係緊張，兩國延長貿易休兵仍為股市帶來支撐。",
+        "url": "https://www.cna.com.tw/news/afe/202612250002.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-24T16:40:28.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "2027年股債配置比75比25 法人正向看美股、中立看台股 - Yahoo新聞",
+        "description": "2027年股債配置比75比25 法人正向看美股、中立看台股 &nbsp;&nbsp; Yahoo新聞 台股明年高低恐差2.4萬點？ 專家揭「532策略」 4檔潛力股曝光 &nbsp;&nbsp; Yahoo股市 AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點 &nbsp;&nbsp; TechNews 科技新報 明年機器人「商業化放量元年」 帶動台灣、日本相關ETF股價上揚 &nbsp;&nbsp; 自由時報 2027台股AI長線需求不變！…",
+        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQdWdfUVRRdzlfZk1yVGREUC1OQW9RQ0V3YzlXZExQdVVkYWV6REVhTWV0QUh6VXV0YUVwcXZZMTVYZXhNQl9oUXdBYVNTSXhteWlQTDBZR1AwTGVtVno2WXRWLXZvbjgyVHZPcUw4aFl6aHV4OTBCWElwS2RtQlVQWGVpQ1ZZaWFjSVJxZ2tUMHVxLWJEWnQxUlpzM25icnlUTGU4ZmUyeFFEV0pWcGVPYkZsV3hUcmJGVzdBMmhFcXRjX1FnZHRYRHI5NmpaeVJKTXdFWFp6anVzanZYdURiRGdwMEVlLXlrNVNyVkIta1FXcnpqM2lGSlBncXJuRG9sZ051TllFN0IyR1V6a0NoZ0FNZk1jWVVhcXZ3NW9rOGJQdHRkaHZQZWQyekVMSE41QUdWY3UxejdtZjRzSFdYaHFaUks?oc=5",
+        "publisher": "Yahoo新聞",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-24T16:30:52.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      },
+      {
+        "title": "美中貿易休戰延長提振市場情緒 美股開盤走揚",
+        "description": "（中央社紐約24日綜合外電報導）美中兩國同意貿易休戰延長6個月，該消息提振了投資人情緒，使華爾街股市主要指數今天開盤走高。",
+        "url": "https://www.cna.com.tw/news/afe/202612240367.aspx",
+        "publisher": "中央社財經",
+        "feed_source": "中央社財經",
+        "category": "台灣",
+        "published_at": "2026-12-24T14:55:20.000Z",
+        "relevance_tags": [
+          "股匯市／資金"
+        ]
+      }
+    ],
+    "國際": [
+      {
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-25T03:16:22.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+        "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-25T01:21:15.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-24T20:56:02.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "Demand for cash jumps in Canada after cyber-attack warning",
+        "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+        "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-24T19:16:27.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+        "description": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+        "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-24T12:35:23.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ]
+      },
+      {
+        "title": "Why new US chip controls will be all but impossible to enforce",
+        "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC Business（英文）",
+        "feed_source": "BBC Business（英文）",
+        "category": "國際",
+        "published_at": "2026-12-23T09:57:01.000Z",
+        "relevance_tags": [
+          "半導體／權值股"
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "GitHub工作收集來源最新可取得資料；頁面讀取已發布結果。報價可能延遲，非逐筆即時行情。",
+    "期交所資料為公開交易報表，日盤／夜盤依原始欄位標示；不能當作當下台指期即時價格。月份排序不代表建議交易合約。",
+    "新聞依台指期相關主題標記與發布時間整理；不自動推論利多利空，不保證事件已完整收錄。",
+    "美國公布時間、日光節約時間與台灣到期／休市請以官方公告為準；沒有可信來源時不填猜測時間。",
+    "僅使用免登入、免金鑰的公開回應；來源要求登入或付款便跳過，不自動註冊、不開通訂閱。",
+    "未提供即時委買賣、成交逐筆、大單或漲跌預測；來源失敗會明示，沒有假資料補值。"
+  ],
+  "morning_brief": {
+    "schema_version": 1,
+    "generated_at": "2026-12-25T04:54:49.249Z",
+    "briefing_date": "2026-12-25",
+    "method": "僅依可驗證數值、公開RSS摘要與明示的主題規則整理，未生成未知事實或漲跌預測。",
+    "session_note": "請另核對台灣休市與期貨到期公告。",
+    "coverage": {
+      "quotes_available": 14,
+      "quotes_total": 14,
+      "news_selected": 6
+    },
+    "overview": [
+      {
+        "text": "美股交易日 2026-12-24，四指數取得 4/4 項：3 漲、1 跌、0 持平。道瓊工業 +0.86%；標普500 +0.71%；那斯達克 +0.63%；費城半導體 -0.9%。",
+        "symbols": [
+          "^DJI",
+          "^GSPC",
+          "^IXIC",
+          "^SOX"
+        ]
+      },
+      {
+        "text": "同一交易日，費半漲跌幅減去那斯達克漲跌幅為 -1.53 個百分點；僅比較已知行情，不代表台指期開盤幅度。",
+        "symbols": [
+          "^SOX",
+          "^IXIC"
+        ]
+      },
+      {
+        "text": "台積電 ADR 348.11 美元／ADR，較前次 -0.5%。ADR與台股現股的交易時段、匯率不同，不能直接換成現股漲幅。",
+        "symbols": [
+          "TSM"
+        ]
+      },
+      {
+        "text": "VIX 波動率 14.82 點，較前次 -5.48%。VIX是波動預期指標，上升不等於股市上漲。",
+        "symbols": [
+          "^VIX"
+        ]
+      },
+      {
+        "text": "美元／新台幣 32.98 新台幣／美元，較前次 -0.22%。數值上升表示美元相對新台幣走強。",
+        "symbols": [
+          "TWD=X"
+        ]
+      },
+      {
+        "text": "美國10年期殖利率指標 5.03 %（殖利率），較前次 +0%。這是美國10年期殖利率指標，不是股票指數。",
+        "symbols": [
+          "^TNX"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "symbol": "^SOX",
+        "name": "費城半導體",
+        "group": "美股",
+        "status": "ok",
+        "close": 9743.253,
+        "previous_close": 9831.26953125,
+        "change": -88.01653124999939,
+        "change_pct": -0.8952712665462714,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T19:15:59.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5ESOX/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=10d",
+        "payload_sha256": "c98169f200b02e0009a8064863fab025a7cab396c68d5644bdbb2fc24e9bcb82",
+        "value_text": "9,743.25 點",
+        "change_text": "-0.9%",
+        "change_value_text": "-88.02 點"
+      },
+      {
+        "symbol": "^IXIC",
+        "name": "那斯達克",
+        "group": "美股",
+        "status": "ok",
+        "close": 25187.15,
+        "previous_close": 25028.9609375,
+        "change": 158.18906250000146,
+        "change_pct": 0.6320240895937079,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T19:15:59.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EIXIC/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=10d",
+        "payload_sha256": "284c6572bda51501d7c642572e9fa68c8c558415dcb305e1594c4d93c85478f1",
+        "value_text": "25,187.15 點",
+        "change_text": "+0.63%",
+        "change_value_text": "+158.19 點"
+      },
+      {
+        "symbol": "TSM",
+        "name": "台積電 ADR",
+        "group": "權值股線索",
+        "status": "ok",
+        "close": 348.11,
+        "previous_close": 349.8500061035156,
+        "change": -1.7400061035156114,
+        "change_pct": -0.49735774565079494,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T18:00:02.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/TSM/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSM?interval=1d&range=10d",
+        "payload_sha256": "e4427fb7553c92320b20d5d7673aff71f94b43e1cde2fd7d018395c6e7258cac",
+        "value_text": "348.11 美元／ADR",
+        "change_text": "-0.5%",
+        "change_value_text": "-1.74 美元／ADR"
+      },
+      {
+        "symbol": "^GSPC",
+        "name": "標普500",
+        "group": "美股",
+        "status": "ok",
+        "close": 7430.93,
+        "previous_close": 7378.43994140625,
+        "change": 52.49005859375029,
+        "change_pct": 0.7113977888359102,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T18:41:06.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=10d",
+        "payload_sha256": "13d7bd5caaa7f423f52a31608b9c0f3ade5b069d2c2933644597b19300e548d4",
+        "value_text": "7,430.93 點",
+        "change_text": "+0.71%",
+        "change_value_text": "+52.49 點"
+      },
+      {
+        "symbol": "^DJI",
+        "name": "道瓊工業",
+        "group": "美股",
+        "status": "ok",
+        "close": 50539.1,
+        "previous_close": 50106.4609375,
+        "change": 432.63906249999854,
+        "change_pct": 0.8634396730586191,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T21:00:00.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EDJI/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=10d",
+        "payload_sha256": "d9e306bf6f3078820a5d6d198a6f045e7a36fededc3864a8696ff93aca4780e2",
+        "value_text": "50,539.1 點",
+        "change_text": "+0.86%",
+        "change_value_text": "+432.64 點"
+      },
+      {
+        "symbol": "^VIX",
+        "name": "VIX 波動率",
+        "group": "風險指標",
+        "status": "ok",
+        "close": 14.82,
+        "previous_close": 15.680000305175781,
+        "change": -0.860000305175781,
+        "change_pct": -5.484695717077925,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T18:15:00.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EVIX/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=10d",
+        "payload_sha256": "71ccd99f9bf5b809989d27905f53520d4c1386a68192ab7bd10fd7cbedf32e04",
+        "value_text": "14.82 點",
+        "change_text": "-5.48%",
+        "change_value_text": "-0.86 點"
+      },
+      {
+        "symbol": "TWD=X",
+        "name": "美元／新台幣",
+        "group": "匯率",
+        "status": "ok",
+        "close": 32.981,
+        "previous_close": 33.0536994934082,
+        "change": -0.07269949340820148,
+        "change_pct": -0.21994359034667177,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-25T04:49:08.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "TWD",
+        "unit": "新台幣／美元",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/TWD%3DX/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX?interval=1d&range=10d",
+        "payload_sha256": "6cc951c2e69ebe41291d4da1860b6961886587ad179d6ce19677162834faa6bc",
+        "value_text": "32.98 新台幣／美元",
+        "change_text": "-0.22%",
+        "change_value_text": "-0.07 新台幣／美元"
+      },
+      {
+        "symbol": "^TNX",
+        "name": "美國10年期殖利率指標",
+        "group": "利率",
+        "status": "ok",
+        "close": 5.028,
+        "previous_close": 5.0279998779296875,
+        "change": 1.2207031208077979e-7,
+        "change_pct": 0.0000024278105525965543,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T19:59:54.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "%（殖利率指標）",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5ETNX/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=10d",
+        "payload_sha256": "7585b0cdd02fc970d1a79823c5dce680804bd535f2c70d4123cc71d2980b79e5",
+        "value_text": "5.03 %（殖利率）",
+        "change_text": "+0%",
+        "change_value_text": "+0 個百分點"
+      },
+      {
+        "symbol": "^TWII",
+        "name": "台灣加權",
+        "group": "台股前次收盤",
+        "status": "ok",
+        "close": 38040.02,
+        "previous_close": 37271.12890625,
+        "change": 768.8910937499968,
+        "change_pct": 2.0629670104278963,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T05:33:25.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "Asia/Taipei",
+        "currency": "TWD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5ETWII/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1d&range=10d",
+        "payload_sha256": "cdeb4ea9f5c0873a8350c123a021cb82ad5296893fb0858bb21b095af3fe058e",
+        "value_text": "38,040.02 點",
+        "change_text": "+2.06%",
+        "change_value_text": "+768.89 點"
+      },
+      {
+        "symbol": "^STOXX50E",
+        "name": "歐洲50",
+        "group": "歐股",
+        "status": "ok",
+        "close": 6257.19,
+        "previous_close": 6241.5,
+        "change": 15.6899999999996,
+        "change_pct": 0.2513818793559164,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T17:00:00.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "Europe/Paris",
+        "currency": "EUR",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTOXX50E?interval=1d&range=10d",
+        "payload_sha256": "3db13d2acea8e9f4b4456b9840680ae75636b386e0f6655bf56a222865ea1b17",
+        "value_text": "6,257.19 點",
+        "change_text": "+0.25%",
+        "change_value_text": "+15.69 點"
+      },
+      {
+        "symbol": "^N225",
+        "name": "日經225",
+        "group": "亞股前次收盤",
+        "status": "ok",
+        "close": 60268.24,
+        "previous_close": 60615.390625,
+        "change": -347.15062500000204,
+        "change_pct": -0.5727103651738674,
+        "session_date": "2026-12-25",
+        "previous_session_date": "2026-12-24",
+        "quoted_at": "2026-12-25T04:39:45.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "Asia/Tokyo",
+        "currency": "JPY",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EN225/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=1d&range=10d",
+        "payload_sha256": "602cec899987a8d87c7cd725cdc37299d77e7b7dbe8328d747c80e10c2d0b125",
+        "value_text": "60,268.24 點",
+        "change_text": "-0.57%",
+        "change_value_text": "-347.15 點"
+      },
+      {
+        "symbol": "^HSI",
+        "name": "香港恆生",
+        "group": "亞股前次收盤",
+        "status": "ok",
+        "close": 22697.41,
+        "previous_close": 22593.490234375,
+        "change": 103.91976562499985,
+        "change_pct": 0.4599544583284043,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T04:09:14.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "Asia/Hong_Kong",
+        "currency": "HKD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/%5EHSI/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=1d&range=10d",
+        "payload_sha256": "3e1d49308e964d7f5f1adbb1443095f2ec09f26ef7c5b91fb3b078a484be93a0",
+        "value_text": "22,697.41 點",
+        "change_text": "+0.46%",
+        "change_value_text": "+103.92 點"
+      },
+      {
+        "symbol": "CL=F",
+        "name": "WTI 原油近月",
+        "group": "能源／地緣風險",
+        "status": "ok",
+        "close": 80.93,
+        "previous_close": 81.29000091552734,
+        "change": -0.36000091552733693,
+        "change_pct": -0.44286002149444004,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T18:44:59.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/CL%3DF/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?interval=1d&range=10d",
+        "payload_sha256": "a8670c09aaf0535d96db6b5730c20a2431fe67adbf1c53d5ff931650a531a9a6",
+        "value_text": "80.93 美元／桶",
+        "change_text": "-0.44%",
+        "change_value_text": "-0.36 美元／桶"
+      },
+      {
+        "symbol": "GC=F",
+        "name": "黃金近月",
+        "group": "避險背景",
+        "status": "ok",
+        "close": 3646.7,
+        "previous_close": 3618.60009765625,
+        "change": 28.099902343749818,
+        "change_pct": 0.7765406948933018,
+        "session_date": "2026-12-24",
+        "previous_session_date": "2026-12-23",
+        "quoted_at": "2026-12-24T18:44:57.000Z",
+        "quote_type": "來源最新報價（可能延遲）",
+        "exchange_timezone": "America/New_York",
+        "currency": "USD",
+        "unit": "",
+        "source": "Yahoo Finance 公開行情（非交易所逐筆即時）",
+        "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
+        "warning": null,
+        "data_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=10d",
+        "payload_sha256": "2153efaef569b19a50d3d4761e41ec93fe962d46ffcfb2cdb9df3c5df5129fa6",
+        "value_text": "3,646.7 美元／盎司",
+        "change_text": "+0.78%",
+        "change_value_text": "+28.1 美元／盎司"
+      }
+    ],
+    "futures": [],
+    "headlines": [
+      {
+        "title": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低 - Yahoo股市",
+        "description": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低 &nbsp;&nbsp; Yahoo股市 川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：「V轉規律」已啟動- 證券 &nbsp;&nbsp; 工商時報 台股跌什麼？除了AI晶片禁令，更要當心AI加速迭代的風險 &nbsp;&nbsp; Yahoo股市 00981A、00403A慘遭雙殺！奇鋐、創意、欣興、健策…9大重疊持股曝光分析師示警- 基金 &nbsp;&nbsp; 旺得富理財網 美股騙線費半翻黑…",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQOFE1UWtUT0JyanJMaVBsaVJuTndiZmFBM3RUMlc2UVBPNHRmX29GX3NsVEgyeFBUWm9IQTNiUU80Um5iYlFhZGxJWm5MNEhFWUQya01tcXJpaUxKT2IxNGE5NXJ0bC1qWEl6ZFVjQVpkWXQwbzRpM09WODhTSEhsczNab21LTGowa1lfNi1RT3Z1MUlqRVBxR3V5Q1RqSXF0YVN0WDZ3QjNwYVRGMzEwV2JvZENKUUxEQWluZUtBVnhscm5kSEh4ajVjbWlfcDlQVUgxdmFMYlZSRHA1Mm1WQlFqUnFYOGd4SXhsMVJROGM3QURJZnJ5XzhFd08wV0FSR0ZySEhNcTVLUl9aVnV5ZGdpXzZTVE51OVdYbHZRb1FCcGluOGVmTFdjS0JhdnZldnpNRHB1ZVZuM0dJMXF3amlSY1hoQzBMRVN2YVJGM2MyUTBqNWx0a082NjRPZ0JwR2xCR1NUc2wyZ1NrcDN3dmQ0X213a0ROdHNGZ3NMbDdlNnNMdHlUMFAwQ0tqa2Y0bURwZVlHc21xdDg?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T02:31:40.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ],
+        "excerpt": "台股下周不妙！川普要簽晶片禁令 台指期夜盤翻車、台積電ADR走低 &nbsp;&nbsp; Yahoo股市 川普要簽晶片禁令台指期夜盤翻黑台股下周警戒？郭哲榮喊話：「V轉規律」已啟動- 證券 &nbsp;&nbsp; 工商時報 台股跌什麼？除了AI晶片禁令，更要當心AI加速迭代的風險 &nbsp;&nbsp; Yahoo股市 00981A、00403A慘遭雙殺！奇鋐、創意、欣興、健策…9大重疊持股曝光分析師示警- 基金 &nbsp;&nbsp; 旺得富理財網 美股騙線費半翻黑…",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "追蹤半導體與大型電子股消息，以及費半、台積電ADR的變化。",
+          "對照股市與匯率的實際變動，不將單一市場方向直接當成台指期訊號。"
+        ]
+      },
+      {
+        "title": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 - Yahoo股市",
+        "description": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 &nbsp;&nbsp; Yahoo股市 台股重回3萬8仍不樂觀？陳重銘點年底反彈關鍵 行情全靠它撐了 &nbsp;&nbsp; Yahoo股市 盤勢分析》下週看內資作帳 指數震盪 外資已低接 &nbsp;&nbsp; 自由財經 台股迎「5大利多、6大利空」試煉 明年Q1仍處餘震期 &nbsp;&nbsp; ETtoday財經雲 沒有永遠的敵人！外資5天狂掃878億變好朋友 專家點破台股沒W底關鍵 &nbsp;…",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxNNDNCaGM0R0dRZmhmTWVRNnBfVjdUSTdxdUgxSjM4cVJ6TTRGaDFwTk5pd01paWlKUXB2djBvODFneTl3eWc4NGpTSlEwRlc1S1lYRno5N3h5YWd6Ym5MRVNUbzB3a3c0cDNWQUFjd1gydUJyajhYSjNjWFBEUjlTUTJuTkgzRGF4c0J6UUNISUVfWU5EZml4bkZOQ284TktnSnVTWTFja09lTHVSVHRMNVl6VmlHMXdwQ3Z0akFpS0pNZFQyOFNnUElEUElKdG9KUUhCNGQ0ODR1ZEZ6aWU3bmhqTFVGeTd4OWlzOE10dTRFM2VNa2VQU3BiMmlNejFmSkU0aDk0U2drak42a2Z4eUlfenhGa282eDYwUGlCQkVNc2FaaGIzZzlZS0hraFZpRnN0bmJyWmtDOHItcVhVelBZUnpGX3RZTDh5UUZLSDZaZExDTkJQM0E1U2xCUFo1eGtBTi14dGNPOENyMVc0WkNsZHBMSzhMNTg4LWFzWUxnVENm?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T01:42:19.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ],
+        "excerpt": "台股反彈768點還沒安全？陳昆仁曝「止跌3訊號」：不能只靠台積電 &nbsp;&nbsp; Yahoo股市 台股重回3萬8仍不樂觀？陳重銘點年底反彈關鍵 行情全靠它撐了 &nbsp;&nbsp; Yahoo股市 盤勢分析》下週看內資作帳 指數震盪 外資已低接 &nbsp;&nbsp; 自由財經 台股迎「5大利多、6大利空」試煉 明年Q1仍處餘震期 &nbsp;&nbsp; ETtoday財經雲 沒有永遠的敵人！外資5天狂掃878億變好朋友 專家點破台股沒W底關鍵 &nbsp;…",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "追蹤半導體與大型電子股消息，以及費半、台積電ADR的變化。",
+          "對照股市與匯率的實際變動，不將單一市場方向直接當成台指期訊號。"
+        ]
+      },
+      {
+        "title": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 - Yahoo股市",
+        "description": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 &nbsp;&nbsp; Yahoo股市 台股下周慘了？川普簽發「晶片管制」聖誕禮包 內行看封關行情：供應鏈緊盯「這反應」 &nbsp;&nbsp; Yahoo新聞 川普允簽最嚴晶片管制法案轉折、後續發展一次看| 全球財經| 全球 &nbsp;&nbsp; UDN 怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制 &nbsp;&nbsp; TechNews 科技新報 川普表…",
+        "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQTno5X0tYSU9RNEpQa05HQ28wQzdBTXN3cVdqWVJRZUhXNU8zYktuZ2NFbEt3elhTUTFKeG4wMy00V21sYjN0NE1WVWxJSjJiTm9FR1BDY2pLUGJaVnlRQTlHZ0Z0VVFTMk4yUjF1V1BzanpYSEdhblZMNHZld2NuQWZYWVdZR05scnhOdXZoa2k1NklyTFhqZUh6MFZ2RTJRT2VyUFIzSzd2S2hvQkV0d25TZVZXREdVMndtSGNYWVRmdjFLdVUzX1JGanFUaV9hY0ZBU21zV2NaSVY2WjBJcFVOcm14M1hZTlZta0paTXF2aml2MUE2dkIyOE9GZ1h1N0dIUUlLWDV3dTdxVkRTZDZ1RU42YWlpTnRWbU9Jem5tRm5HSzJIenk4Y1FiN1RqQUJXNmhsZkViSjhaeWVaY2FRb1lUdzJsQmJiMW9Tck1MY2lyVGlJQ3U1dTFpbTFGc0ZTLTliaUlLTVRBS1BuX3JDZERmSjRwSl9OZDBOU1ZOb0NkMjJLWnZzTTk4Vk5RbnBocGVmRUZZQTVHMWRkVWg4empBTG9xRUYzdTk1UkNxbXpUNk01ajBDa1BnQUtISmtQSENyS3VVOFhfV0lhRDc3T3Z5SmJ1XzZsM0RiY2x1YUFMZDRldzVpd081dnZENk9sUTRyamEtQUdhcTM4TEZjTQ?oc=5",
+        "publisher": "Yahoo股市",
+        "feed_source": "Google 新聞・台灣財經彙整",
+        "category": "台灣",
+        "published_at": "2026-12-25T01:12:27.000Z",
+        "relevance_tags": [
+          "半導體／權值股",
+          "股匯市／資金"
+        ],
+        "excerpt": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 &nbsp;&nbsp; Yahoo股市 台股下周慘了？川普簽發「晶片管制」聖誕禮包 內行看封關行情：供應鏈緊盯「這反應」 &nbsp;&nbsp; Yahoo新聞 川普允簽最嚴晶片管制法案轉折、後續發展一次看| 全球財經| 全球 &nbsp;&nbsp; UDN 怕斷維修反讓核心技術被仿製，艾司摩爾傳遊說美修改 MATCH 法案執行機制 &nbsp;&nbsp; TechNews 科技新報 川普表…",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "追蹤半導體與大型電子股消息，以及費半、台積電ADR的變化。",
+          "對照股市與匯率的實際變動，不將單一市場方向直接當成台指期訊號。"
+        ]
+      },
+      {
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "description": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+        "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-25T03:16:22.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ],
+        "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "留意政策或事件後續公告，以及能源、避險資產與波動指標的變化。"
+        ]
+      },
+      {
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+        "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-25T01:21:15.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ],
+        "excerpt": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "留意政策或事件後續公告，以及能源、避險資產與波動指標的變化。"
+        ]
+      },
+      {
+        "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+        "description": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+        "publisher": "BBC World（英文）",
+        "feed_source": "BBC World（英文）",
+        "category": "國際",
+        "published_at": "2026-12-24T20:56:02.000Z",
+        "relevance_tags": [
+          "地緣／政策風險"
+        ],
+        "excerpt": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+        "summary_kind": "來源公開摘要摘錄",
+        "watch_points": [
+          "留意政策或事件後續公告，以及能源、避險資產與波動指標的變化。"
+        ]
+      }
+    ],
+    "missing": [],
+    "calendar": {
+      "status": "partial",
+      "events": [],
+      "unparsed_events": 313,
+      "source_url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "window_hours": 48,
+      "note": "僅BLS未來48小時日程；不涵蓋FOMC、BEA的PCE／GDP或台灣事件，不能視為完整重大事件清單。",
+      "payload_sha256": "92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501"
+    }
+  }
+}
